@@ -6,8 +6,18 @@
 .container {
   display: flex;
   flex-wrap: wrap;
-  max-width: 960px;
+  width: 500px;
+  height: 500px;
+  justify-content: center;
+  align-items: center;
+  padding: 5px;
+  margin: 20px auto;
 }
-.box {
+.square {
+  box-sizing: border-box;
   border: 1px solid black;
+  padding: 5px;
+}
+.train {
+  background-color: black;
 }
