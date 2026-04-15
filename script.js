@@ -9,6 +9,15 @@ sizeButton.addEventListener("click", () => {
     div.style.width = `calc(100% / ${size})`;
     div.style.height = `calc(100% / ${size})`;
     div.classList.add("square");
+    // div.addEventListener("mouseover", () => {
+    //   div.classList.add("trail");
+    // });
     containerEle.appendChild(div);
+  }
+});
+
+containerEle.addEventListener("mouseover", (e) => {
+  if (e.target.classList.contains("square")) {
+    e.target.style.backgroundColor = "blue";
   }
 });
